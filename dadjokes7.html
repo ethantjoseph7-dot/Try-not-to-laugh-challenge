@@ -1,0 +1,154 @@
+<html>
+    <head>
+        <title>
+            DAD JOKES
+        </title>
+    </head>
+    <body style="background-image: url('Futuristic Charcoal Polygon Glow.png')">
+        <h1 style="
+            color: #DFFF00;
+            gap: 20px;
+            font-family: 'Space Grotesk', sans-serif;
+            text-align: center
+            ">
+            TRY NOT TO LAUGH!
+        </h1>
+        <h1 style="
+            color: #DFFF00;
+            gap: 20px;
+            font-family: 'Space Grotesk', sans-serif;
+            text-align: center;
+            ">
+          DAD JOKES  
+        </h1>
+        <h2 style="
+                color: #DFFF00;
+                gap: 20px;
+                font-family: 'Space grotesk', sans-serif;
+                text-align: center;
+                ">
+                JOKE 8/50
+        </h2>
+        <h1 style="
+            color: #DFFF00;
+            gap: 20px;
+            font-family:'Courier New', Courier, monospace;
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            ">
+            What does an educated owl say?
+        </h1>
+        <input type="text" id="answer" placeholder="Enter your answer..." style="
+                            background-color: #292D36;
+                            color: white;
+                            border: 1px solid #454954;
+                            border-radius: 10px;
+                            width: 300px;
+                            padding: 15px;
+                            font-family: 'Courier New', Courier, monospace;
+                            font-size: 15px;
+                            box-sizing: border-box;
+                            outline: none;
+                            position: absolute;
+                            top: 50%;
+                            left: 50%;
+                            transform: translate(-50%,-50%)">
+        <div style="
+             position: absolute;
+             top: 64%;
+             left: 50%;
+             transform: translate(-50%,-50%)">
+        <button onclick = "checkAnswer()"
+            style="
+            background-color: #DFFF00;
+            color: black;
+            border: 1px solid #DFFF00;
+            border-radius: 10px;
+            padding: 16px 30px;
+            font-family: 'Space grotesk', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer; 
+            ">
+            SUBMIT
+        </button>
+        <button onclick = "showAnswer()"
+                style="
+                    background-color: #DFFF00;
+                    color: black;
+                    border: 1px solid #DFFF00;
+                    border-radius: 10px;
+                    padding: 16px 30px;
+                    font-family: 'Space grotesk', sans-serif;
+                    font-size: 16px;
+                    font-weight: 600;
+                    cursor: pointer;">
+                    SHOW ANSWER
+        </button>
+        <h2 id = "result"></h2>
+        <script>
+            function checkAnswer(){
+                let userAnswer = document.getElementById("answer").value;
+                if(userAnswer.trim() === "Whom" ||
+                    userAnswer.trim().toLowerCase() === "whom" ||
+                    userAnswer.trim() === "Whom!") {
+                        document.getElementById("result").innerHTML = "✅Correct!";
+                        document.getElementById("result").style.color = "lime";
+                    }
+                else{
+                    document.getElementById("result").innerHTML = "❌Nope!, The owl says \"Whom!\""
+                    document.getElementById("result").style.color = "red"            
+                  }
+            }
+
+            function showAnswer() {
+                document.getElementById("result").innerHTML = "The owl says \"Whom\""
+                document.getElementById("result").style.color = "white"
+            }
+
+            
+        </script>
+            </div>
+            <button style="
+                background-color: #DFFF00;
+                color: black;
+                border: 1px solid;
+                border-radius: 10px;
+                padding: 16px 30px;
+                font-family: 'Space Grotesk', sans-serif;
+                font-size: 16px;
+                font-weight: 600;
+                cursor: pointer;
+                position: absolute;
+                top: 90%;
+                left: 85%;
+                transform: translate(-50%,-50%);
+                ">
+                <a href = "dadjokes8.html";>
+                    NEXT
+                </a>
+            </button>
+            
+            <button style="
+                background-color: #DFFF00;
+                color: black;
+                border: 1px solid;
+                border-radius: 10px;
+                padding: 16px 30px;
+                font-family: 'Space grotesk', sans-serif;
+                font-size: 16px;
+                font-weight: 600;
+                cursor: pointer;
+                position: absolute;
+                top: 90%;
+                left: 94%;
+                transform: translate(-50%,-50%)"
+                ;>
+                <a href = "next.html">
+                LOBBY
+                </a>
+             </button>
+    </body>
+</html>

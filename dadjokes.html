@@ -1,0 +1,168 @@
+<html>
+    <head>
+        <title>Dad Jokes</title>
+    </head>
+    <body style="
+    margin: 0;
+    min-height: 100vh;
+    background-image: url('Futuristic Charcoal Polygon Glow.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    color: #DFFF00;
+    overflow-x: hidden;">
+    <h1 style ="
+        text-align:center;
+        font-family: 'Space Grotesk', sans-serif;
+        ">
+        TRY NOT TO LAUGH!
+        </h1>
+        <h1 style ="
+        text-align:center;
+        font-family: 'Space Grotesk', sans-serif;
+        ">
+        DAD JOKES  
+    </h1>
+      <h2 style ="
+        text-align:center;
+        font-family: 'Space Grotesk', sans-serif;">
+      JOKE 1/50
+      </h2>
+      <div style="
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+         position: absolute;
+         top: 35%;
+         left: 17.5%;
+         transform: translateX(-50%,-50%);
+         ">
+
+      <h1 style ="
+        text-align: center;
+        font-family: 'Courier New', sans-serif;
+        font-size: 30px;">
+        What happens when you touch Dwayne Johnson's backside?</h1></div>
+        <div style="
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        position: absolute;
+        top: 45%;
+        left: 37.5%;
+        transform: translateX(-50%,-50%);
+         
+         "> 
+        <input type="text"
+         id="answer"
+         placeholder="Enter your answer..."
+        style="
+            width: 300px;
+            padding: 15px;
+            background-color:  #292D36;
+            color: white;
+            border: 1px solid #454954;
+            border-radius: 10px;
+            font-family: 'courier new', sans-serif;
+            font-size: 15px;
+            box-sizing: border-box;
+            outline: none;
+            "></div>
+<div style="
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+         position: absolute;
+         top: 55%;
+         left: 36.5%;
+         transform: translateX(-50%,-50%);
+         ">
+<button onclick="checkAnswer()" 
+    style="
+        background: #DFFF00;
+        color:black;
+        border: 1px solid #454954;
+        border-radius: 12px;
+        padding:  16px 30px;
+        font-size: 16px;
+        font-family:'Space Grotesk', sans-serif;
+        font-weight: 600;
+        cursor: pointer;
+        ">
+        SUBMIT
+    </button>
+
+<button onclick="showAnswer()" 
+style="
+        background: #DFFF00;
+        color:black;
+        border: 1px solid;
+        border-radius: 12px;
+        padding:  16px 30px;
+        font-size: 16px;
+        font-family:'Space Grotesk', sans-serif;
+        font-weight: 600;
+        cursor: pointer;
+        ">SHOW ANSWER</button>
+
+<h3 id="result"></h3>
+<script>
+
+function checkAnswer() {
+
+    let userAnswer = document.getElementById("answer").value;
+
+    if (userAnswer.trim() === "You hit rock bottom" ||  userAnswer.trim() === "You hit rock bottom!" || userAnswer.trim() === "you hit rock bottom" || userAnswer.trim() === "u hit rock bottom") {
+
+        document.getElementById("result").innerHTML = "✅ Correct!";
+        document.getElementById("result").style.color = "lime";
+
+    } else {
+
+        document.getElementById("result").innerHTML = "❌ Nope!You hit rock bottom!";
+        document.getElementById("result").style.color = "red";
+     }
+}
+function showAnswer() {
+
+    document.getElementById("result").innerHTML =
+    "You hit rock bottom!";
+document.getElementById("result").style.color = "white";
+}
+</script>
+</div>
+<div style="
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: absolute;
+    top: 85%;
+    left: 85%;
+    transform: translateX(-50%);
+">
+<button style="
+        background: #DFFF00;
+        color:black;
+        border: 1px solid;
+        border-radius: 12px;
+        padding:  16px 30px;
+        font-size: 16px;
+        font-family:'Space Grotesk', sans-serif;
+        font-weight: 600;
+        cursor: pointer;
+        "><a href="dadjokes1.html">NEXT</a></button>
+        <button style="
+        background: #DFFF00;
+        color:black;
+        border: 1px solid;
+        border-radius: 12px;
+        padding:  16px 30px;
+        font-size: 16px;
+        font-family:'Space Grotesk', sans-serif;
+        font-weight: 600;
+        cursor: pointer;
+        "><a href="next.html">LOBBY</a></button>
+</div>
+</body>
+</html>

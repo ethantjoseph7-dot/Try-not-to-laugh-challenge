@@ -1,0 +1,155 @@
+<html>
+    <head>
+        <title>
+            DAD JOKES
+        </title>
+    </head>
+    <body style="
+    background-image: url('Futuristic Charcoal Polygon Glow.png')">
+    <h1 style="
+    text-align: center;
+    color: #DFFF00;
+    font-family: 'Space Grotesk', sans-serif;
+    ">
+    TRY NOT TO LAUGH!
+    </h1>
+    <h1 style="
+    color: #DFFF00;
+    text-align: center;
+    font-family: 'Space Grotesk', sans-serif;">DAD JOKES</h1>
+    <h2 style="
+        color:#DFFF00;
+        text-align: center;
+        font-family: 'Space Grotesk', sans-serif">
+        JOKE 5/50</h2>
+        <h1 style="
+        color:#DFFF00;
+        position: absolute;
+        top: 40%;
+        left: 2.5%;
+         transform: translate(-50%,-50%)
+         20px;
+         font-family:'Courier New', Courier, monospace; ">Two cannibals are eating a clown. What does one say to the other?</h1>
+         <input type="text"
+                id="answer"
+                placeholder="Enter your answer..."
+                style="
+                background-color: #292D36;
+        color: white;
+        border: 1px solid;
+        border-radius: 10px;
+        width: 300px;
+        padding: 15px;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 15px;
+            box-sizing: border-box;
+            outline: none;
+        position: absolute;
+        top: 50%;
+        left: 40%;
+        transform: translateX(-50%,-50%);">
+        <div style="
+            position: absolute;
+            top: 65%;
+            left: 51.5%;
+            transform: translate(-50%,-50%);">
+
+        <button onclick="checkAnswer()"
+            style="
+            background: #DFFF00;
+            color:black;
+            border: 1px solid;
+            border-radius: 12px;
+            padding:  16px 30px;
+            font-size: 16px;
+            font-family:'Space Grotesk', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            ">SUBMIT
+            </button>
+            <button onclick="showAnswer()"
+                style="
+                background: #DFFF00;
+            color:black;
+            border: 1px solid;
+            border-radius: 12px;
+            padding:  16px 30px;
+            font-size: 16px;
+            font-family:'Space Grotesk', sans-serif;
+            font-weight: 600;
+            cursor: pointer;">
+            SHOW ANSWER
+            </button>
+            <p id="result" style="text-align: center;"></p>
+            <script>
+                function checkAnswer(){
+                    let userAnswer = document.getElementById("answer").value;
+                    if (userAnswer.trim().toLowerCase() === "does this taste funny" || userAnswer.trim() === "Does this taste funny?") {
+                        document.getElementById("result").innerHTML = "✅Correct!";
+                        document.getElementById("result").style.color = "lime";
+                    } else {
+                        document.getElementById("result").innerHTML = "❌Nope! He asks 'Does this taste funny?'";
+                        document.getElementById("result").style.color = "red";
+                    }
+                }
+
+                function showAnswer(){
+                    document.getElementById("result").innerHTML = "He asks, 'Does this taste funny?'";
+                    document.getElementById("result").style.color = "white";
+                }
+            </script>
+        </div>
+        <button style="
+        background-color: #DFFF00;
+        color: black;
+        border: 1px solid;
+        border-radius: 12px;
+        padding: 16px 30px;
+        font-size: 16px;
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 600;
+        cursor: pointer;
+        position: absolute;
+        top: 90%;
+        left: 80%;
+        transform: translate(-50%,-50%)"><a href ="dadjokes5.html"
+        >NEXT</a></button>
+        <button style="
+            background-color: #DFFF00;
+            color: black;
+            border: 1px solid;
+            border-radius: 12px;
+            padding: 16px 30px;
+            font-size: 16px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            position: absolute;
+            top: 90%;
+            left: 89%;
+            transform: translate(-50%,-50%)
+        "><a href="next.html">LOBBY</a></button>
+        <div class="small-box">
+               A Cannibal is a person who eats human flesh, or an animal that eats another animal of its own species.
+        </div>
+<h4>
+<style>
+.small-box {
+    width: 250px;
+    height: 250px;
+    background-color: #292D36;
+    border-radius: 10px;
+    position: absolute;
+    top: 80%;
+    left:10%;
+    transform: translate(-50%,-50%);
+    color: white;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 30px;
+    gap: 20px;
+ }
+
+    </style> 
+    </h4>
+    </body>
+</html>

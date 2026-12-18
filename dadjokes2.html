@@ -1,0 +1,196 @@
+<html>
+    <head>
+        <title>
+            DAD JOKES
+        </title>
+    </head>
+    <body style="background-image: url('Futuristic Charcoal Polygon Glow.png'); color: #DFFF00;">
+       <h1 style ="
+        text-align:center;
+        font-family: 'Space Grotesk', sans-serif;
+        ">
+        TRY NOT TO LAUGH!
+    </h1>
+    <h1 style ="
+        text-align:center;
+        font-family: 'Space Grotesk', sans-serif;
+        ">
+        DAD JOKES
+    </h1>
+    <h2 style ="
+        text-align:center;
+        font-family: 'Space Grotesk', sans-serif;
+        ">
+        JOKE 3/50
+    </h2>
+    <div style="
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+         position: absolute;
+         top: 35%;
+         left: 20%;
+         transform: translateX(-50%,-50%);
+         ">
+    <h1 style="
+        text-align: center;
+        font-family: 'courier new', sans-serif;
+        font-size: 30px;  ">
+        Why is the mushroom always invited to parties?
+            </h1>
+            </div>
+            <div id="imagePopup" style="
+            display: none;
+            position: fixed;
+            top: 60%;
+            left: 0%;
+            width: 20%;
+            height: 30%;
+            background: rgba(0,0,0,0.85);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            ">
+            <div style="
+                background: #292D36;
+                padding: 20px;
+                border-radius: 15px;
+                text-align: center;
+                ">  
+                <img src="Minecraft Mushroom Fun Fact Sign.png" style="
+                width: 300px;
+                border-radius: 12px;">
+                
+            <br> <br>
+        
+            <button onclick="closePopup()" style="
+            background: #DFFF00;
+            color:black;
+            border: none;
+            border-radius: 10px;
+            padding: 10px 25px;
+            cursor: pointer;
+            font-weight: bold;">CLOSE</button>
+
+        </div>
+        </div>
+            <input  
+            type="text"
+            id = "answer"
+            placeholder="Enter your answer..."
+             style="
+            width: 300px;
+            padding: 15px;
+            position: absolute;
+            top: 45%;
+            left: 37.5%;
+            transform: translateX(-50%,-50%);
+            background-color: #292D36;
+            color: white;
+            border: 1px solid #454954;
+            border-radius: 10px;
+            font-family: 'courier new', sans-serif;
+            font-size: 15px;
+             box-sizing: border-box;
+            outline: none;
+            ">      
+                  <div style="
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+         position: absolute;
+         top: 55%;
+         left: 36.5%;
+         transform: translateX(-50%,-50%);
+         ">
+         <button onclick="checkAnswer(); showPopup()"
+         style="
+            background: #DFFF00;
+            color:black;
+            border: 1px solid;
+            border-radius: 12px;
+            padding:  16px 30px;
+            font-size: 16px;
+            font-family:'Space Grotesk', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+        ">
+        SUBMIT
+    </button>
+    <button onclick="showAnswer(); showPopup()"
+    style="
+            background: #DFFF00;
+            color:black;
+            border: 1px solid;
+            border-radius: 12px;
+            padding:  16px 30px;
+            font-size: 16px;
+            font-family:'Space Grotesk', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+        ">
+        SHOW ANSWER
+        </button>
+        <h3 id = "result"></h3>
+        <script>
+            function checkAnswer(){
+                let userAnswer = document.getElementById("answer").value;
+                if (userAnswer.trim() === "Because he's a FUNgi" ||
+                 userAnswer.trim().toLowerCase() === "because hes a fungi" ||
+                userAnswer.trim() === "because he's a FUNgi" ||
+                userAnswer.trim() === "Because hes a fungi"){
+                document.getElementById("result").innerHTML = "✅ Correct!";
+                document.getElementById("result").style.color = "lime";
+                }
+                else
+                {
+                   document.getElementById("result").innerHTML = "❌Nope! It's because he's a FUNgi!";
+                   document.getElementById("result").style.color = "red";
+                }
+                    }
+                 function showAnswer(){
+                    document.getElementById("result").innerHTML = 
+                    "Because he's a FUNgi!"
+                    document.getElementById("result").style.color ="white"
+                 }   
+                 function showPopup() {
+                    document.getElementById("imagePopup").style.display = "flex"
+                 }
+
+                 function closePopup() {
+                    document.getElementById("imagePopup").style.display = "none";
+                 }
+        </script>
+        </div>
+        <div style="
+        position: absolute;
+        top: 90%;
+        left: 80%";>
+        <button style="
+        background-color: #DFFF00;
+        color: black;
+        border: 1px solid;
+        border-radius: 12px;
+        padding: 16px 30px;
+        font-size: 16px;
+        font-family:'Space Grotesk', sans-serif;
+        font-weight: 600;
+        cursor: pointer;
+        ">
+            <a href = "dadjokes3.html">NEXT</a>
+        </button>
+        <button style="
+            background-color: #DFFF00;
+            color: black;
+            border: 1px solid;
+            border-radius: 12px;
+            padding: 16px 30px;
+            font-size: 16px;
+            font-family:'Space Grotesk', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            " ><A href="next.html">LOBBY</A></button> 
+        </div>
+    </body>
+</html>
+</html>

@@ -1,0 +1,149 @@
+<html>
+    <head>
+        <title>
+            DAD JOKES
+        </title>
+    </head>
+    <body style="
+    background-image: url('Futuristic Charcoal Polygon Glow.png')">
+    <h1 style="
+        text-align: center;
+        color: #DFFF00;
+        font-family: 'Space Grotesk', sans-serif;
+        gap: 20px;
+        ">
+         TRY NOT TO LAUGH!
+    </h1>
+        <h1 style="
+                color: #DFFF00;
+                font-family: 'Space Grotesk', sans-serif;
+                text-align: center;
+                gap: 20px;
+                ">
+            DAD JOKES
+        </h1>
+        <h2 style="
+            color: #DFFF00;
+            font-family: 'Space Grotesk', sans-serif;
+            text-align: center;
+            gap: 20px;">JOKE 6/50
+        </h2>
+        <H1 style="
+             color: #DFFF00;
+             gap: 20px;
+             font-family: 'Courier New', Courier, monospace;    
+             position: absolute;
+             top: 40%;
+             left: 25%;
+             transform: transkate(-50%,-50%);">
+            What fruits likes to go on slides?
+    </H1>
+    <input type="text"
+            id="answer"
+            placeholder="Enter your answer..."
+            style="
+                background-color: #292D36;
+                color: white;
+                border: 1px solid #454954;
+                border-radius: 10px;
+                width: 300px;
+                padding: 15px;
+                font-family:'Courier New', Courier, monospace;
+                font-size: 15px;
+                box-sizing: border-box;
+                outline: none;
+                position: absolute;
+                top: 50%;
+                left: 39%;
+                transform: translate;
+            ">
+            <div style="
+                position: absolute;
+                top: 67.5%;
+                left: 50.5%;
+                transform: translate(-50%,-50%)">
+            <button onclick="checkAnswer()"
+                    style="
+                        background-color: #DFFF00;
+                        color: black;
+                        border: 1px solid;
+                        border-radius: 12px;
+                        padding: 16px 30px;
+                        font-family: 'Space Grotesk', sans-serif;
+                        font-size: 16px;
+                        font-weight: 600;
+                        cursor: pointer;
+                        ">
+            SUBMIT
+            </button>
+            <button onclick="showAnswer();"
+                    style="
+                        background-color: #DFFF00;
+                        color: black;
+                        border: 1px solid;
+                        border-radius: 12px;
+                        padding: 16px 30px;
+                        font-family: 'Space grotesk', sans-serif;
+                        font-weight: 600;
+                        font-size: 16px;
+                        cursor: pointer;
+                        ">SHOW ANSWER
+                        </button>
+                        <h2 id ="result"></h2>
+            <script>
+                            function checkAnswer() {
+                            let userAnswer = document.getElementById("answer").value
+                            if (userAnswer.trim() === "A KiWIII" ||
+                                userAnswer.trim().toLowerCase() === "a kiwi" ||
+                                userAnswer.trim() === "A Kiwi"){
+                            document.getElementById("result").innerHTML = "✅Correct!";
+                            document.getElementById("result").style.color = "lime"    
+                        }     
+                    else {
+                        document.getElementById("result").innerHTML = "❌Nope!Its a KiWIIII!"
+                        document.getElementById("result").style.color = "red"
+                    }
+                }
+
+                function showAnswer() {
+                    document.getElementById("result").innerHTML = "A KiWIIIIIIIIIIII!"
+                    document.getElementById("result").style.color = "white"
+                }
+            </script>
+        </div>
+        <div style="
+            position: absolute;
+            top: 90%;
+            left: 85%;
+            transform: translate(-50%,-50%)">
+        <button style="
+            background-color: #DFFF00;
+            color: black;
+            border: 1px solid;
+            border-radius: 10px;
+            padding: 16px 30px;
+            font-family: 'Space grotesk', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 16px;"><A href = "dadjokes6.html">
+            NEXT</A>
+        </button>
+        </div>
+        <div style="
+                position: absolute;
+                top: 90%;
+                left: 94%;
+                transform: translate(-50%,-50%)">
+        <button style="
+            background-color: #DFFF00;
+            color: black;
+            border: 1px solid;
+            border-radius: 10px;
+            padding: 16px 30px;
+            font-family: 'Space grotesk', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;"><a href="next.html">LOBBY</a></button>
+        </div>
+    </body>
+</html>
