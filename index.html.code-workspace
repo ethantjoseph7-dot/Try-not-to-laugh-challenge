@@ -2,6 +2,10 @@
 	"folders": [
 		{
 			"path": "."
+		},
+		{
+			"name": "Try-not-to-laugh-challenge",
+			"path": "Try-not-to-laugh-challenge"
 		}
 	]
 }
